@@ -1,0 +1,288 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-image: url("background1.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    
+}
+.intro{
+    text-align: center;
+}
+.img{
+    margin: 50px auto;
+    color: rgb(35,60,66);
+}
+.img h1{
+    font-size: 56px;
+    
+}
+.img h2{
+    font-size: 42px;
+    font-weight: lighter;
+
+}
+.intro h3{
+    color: rgb(208,8,8);
+    font-size: 36px;
+    font-style: italic;
+    font-weight: lighter;
+}
+.h1{
+    font-size: 108px;
+    letter-spacing: 25px;
+    font-weight: 200;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(35, 60, 66);
+}
+.menu-categories{
+    background-color: white;
+    width: 100%;
+    box-sizing: border-box;
+    
+    padding: 50px;
+}
+.menu-categories h2{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 200;
+    font-size: 28px;
+    
+}
+.menu-items-wrapper{
+    width: 95%;
+    margin: 20px auto;
+    display: flex;
+}
+.menu-items-col1{
+    width: 45%;
+    margin: 20px auto;
+    
+    
+
+}
+.menu-items-col2{
+    width: 45%;
+    margin: 20px auto;
+    
+    
+
+}
+.menu-item{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+}
+.item-img{
+    width: 30%;
+}
+.item-desc{
+    width:45% ;
+}
+.item-price{
+    width: 15%;
+    color:rgb(208,8,8) ;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-top: -30px;
+}
+.item-img img{
+    border-radius: 50%;
+    aspect-ratio: 1/1;
+    width: 100%;
+    object-fit: cover;
+}
+.item-name{
+    color: rgb(208, 8, 8);
+    font-size: 22px;
+    font-style: italic;
+    font-weight: bold;
+    margin-bottom: 5px;
+
+}
+.item-about{
+    color: #766c6c;
+    margin-top: 5px;
+
+}
+.reservation h1{
+    color:rgb(208,8,8);
+    font-style: italic;
+    font-size: 42px;
+    font-weight: lighter;
+    text-align: center;
+}
+.reservation h2{
+    color:  rgb(35, 60, 66);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 56px;
+    font-weight: 200;
+    text-align: center;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+}
+input{
+    border: none;
+    display: block;
+    margin: auto;
+    width: 60%;
+    background-color: transparent;
+    border-bottom: 1px solid rgb(201, 72, 72);
+    height: 40px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+input:focus{
+    outline: none;
+}
+.submit{
+    color: white;
+    border: none;
+    width: 15%;
+    height: 60px;
+    background-color: rgb(201, 72, 72);
+    display: block;
+    margin: 20px auto;
+    cursor: pointer;
+    border-radius: 10px;
+
+}
+.contact{
+    background-color: white;
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    padding: 50px;
+}
+.contact img{
+    width:280px;
+    height: 80px;
+    object-fit: cover;
+    
+}
+ul li{
+    display: inline-block;
+    padding: 20px 50px 20px 50px;
+    color: tomato;
+    cursor: pointer;
+
+}
+footer{
+    background-color: rgb(35,60,60);
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 16px;
+    font-size: 13px;
+    position: static;
+    width: 100%;
+    letter-spacing: 0.5px;
+    line-height: 1.6;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+
+/* Tablets (screens 992px and smaller) */
+@media (max-width: 992px) {
+    .h1 {
+        font-size: 72px;
+        letter-spacing: 15px;
+    }
+
+    .menu-items-wrapper {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .menu-items-col1,
+    .menu-items-col2 {
+        width: 100%;
+        margin: 0;
+    }
+
+    input {
+        width: 80%;
+    }
+}
+
+/* Mobile Phones (screens 600px and smaller) */
+@media (max-width: 600px) {
+    html,body{
+        overflow-x: hidden;
+    }
+    body {
+        background-attachment: scroll;
+    }
+
+    .img h1 {
+        font-size: 34px;
+    }
+
+    .img h2 {
+        font-size: 24px;
+    }
+
+    .intro h3 {
+        font-size: 26px;
+    }
+
+    .h1 {
+        font-size: 46px;
+        letter-spacing: 8px;
+    }
+
+    .menu-categories {
+        padding: 30px 15px;
+    }
+
+    .menu-item {
+        flex-direction: column;
+        text-align: center;
+        padding-bottom: 20px;
+        border-bottom: 1px solid #eee;
+    }
+
+    .item-img {
+        width: 120px;
+    }
+
+    .item-desc,
+    .item-price {
+        width: 100%;
+        text-align: center;
+        margin-top: 8px;
+    }
+    
+    .reservation{
+        padding: 0 15px;
+        box-sizing: border-box;
+    }
+    .reservation h1 {
+        font-size: 32px;
+    }
+
+    .reservation h2 {
+        font-size: 32px;
+        letter-spacing: 3px;
+    }
+
+    input {
+        width: 90%;
+    }
+
+    .submit {
+        width: 80%;
+    }
+
+    ul li {
+        display: block;
+        padding: 12px 0;
+    }
+}
